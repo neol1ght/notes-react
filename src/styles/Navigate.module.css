@@ -1,0 +1,14 @@
+.navbar ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    align-items: center;
+    padding: 25px 10px;
+    background-color: #333333;
+}
+
+.navbar li {
+    color: white;
+    font-weight: bold;
+}
+
